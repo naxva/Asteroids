@@ -4,8 +4,8 @@ import pygame
 
 
 class Shot(CircleShape):
-    def __init__(self, x, y, radius):
-        super().__init__(x, y, SHOT_RADIUS)
+    def __init__(self, positionVec):
+        super().__init__(positionVec.x, positionVec.y, SHOT_RADIUS)
 
     def draw(self, screen):
         pygame.draw.circle(
